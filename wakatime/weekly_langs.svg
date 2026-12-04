@@ -11,196 +11,138 @@
   />
   
   <g transform="translate(0.0, 10) scale(1)">
-      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly wrote in Blade Template</text>
+      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly wrote in PHP</text>
     
-            <rect x="30" y="106.38029160282663" width="30" height="0.119708397173368" fill="#0080fd" rx="2" ry="2">
+            <rect x="30" y="106.40972578564673" width="30" height="0.09027421435326953" fill="#1f8eff" rx="2" ry="2">
+              <title>CSS: 00m</title>
+            </rect>
+           
+            <rect x="30" y="84.99357873539095" width="30" height="21.41614705025577" fill="#008bff" rx="2" ry="2">
+              <title>PHP: 01:37</title>
+            </rect>
+           
+            <rect x="30" y="61.50400780050499" width="30" height="23.48957093488596" fill="#0f53e2" rx="2" ry="2">
+              <title>Blade Tem…: 01:46</title>
+            </rect>
+           
+            <rect x="30" y="61.39933672202378" width="30" height="0.10467107848121164" fill="#0078f4" rx="2" ry="2">
               <title>Git: 00m</title>
             </rect>
            
-            <rect x="30" y="106.35443735879366" width="30" height="0.02585424403297554" fill="#2961d7" rx="2" ry="2">
-              <title>Python: 00m</title>
+            <rect x="30" y="61.16358072658989" width="30" height="0.23575599543389253" fill="#0062ff" rx="2" ry="2">
+              <title>Other: 01m</title>
             </rect>
            
-            <rect x="30" y="88.06452479992589" width="30" height="18.28991255886777" fill="#008dff" rx="2" ry="2">
-              <title>Blade Tem…: 02:07</title>
+            <rect x="30" y="60.3960883071326" width="30" height="0.7674924194572884" fill="#0071ff" rx="2" ry="2">
+              <title>Bash: 03m</title>
             </rect>
            
-            <rect x="30" y="86.293556838089" width="30" height="1.7709679618368943" fill="#174cff" rx="2" ry="2">
-              <title>YAML: 12m</title>
+            <rect x="30" y="58.296195493989636" width="30" height="2.0998928131429655" fill="#115ad5" rx="2" ry="2">
+              <title>JavaScript: 09m</title>
             </rect>
            
-            <rect x="30" y="51.76514707585947" width="30" height="34.528409762229536" fill="#1845e7" rx="2" ry="2">
-              <title>PHP: 04:01</title>
-            </rect>
-           
-            <rect x="30" y="51.45055288278922" width="30" height="0.3145941930702523" fill="#0b7dff" rx="2" ry="2">
-              <title>Bash: 02m</title>
-            </rect>
-           
-            <rect x="30" y="46.50000000000002" width="30" height="4.950552882789198" fill="#0053ff" rx="2" ry="2">
-              <title>Markdown: 34m</title>
+            <rect x="30" y="46.499999999999986" width="30" height="11.796195493989647" fill="#1346ff" rx="2" ry="2">
+              <title>Markdown: 53m</title>
             </rect>
            <text x="45.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sat</text> 
-            <rect x="75" y="105.88419240288432" width="30" height="0.6158075971156807" fill="#0080fd" rx="2" ry="2">
-              <title>Git: 04m</title>
+            <rect x="75" y="103.65857319486308" width="30" height="2.841426805136914" fill="#056cf4" rx="2" ry="2">
+              <title>TypeScript: 12m</title>
             </rect>
            
-            <rect x="75" y="87.78440213632591" width="30" height="18.09979026655842" fill="#008dff" rx="2" ry="2">
-              <title>Blade Tem…: 02:06</title>
+            <rect x="75" y="93.60620521370926" width="30" height="10.05236798115382" fill="#008bff" rx="2" ry="2">
+              <title>PHP: 45m</title>
             </rect>
            
-            <rect x="75" y="82.39480703691652" width="30" height="5.389595099409385" fill="#1845e7" rx="2" ry="2">
-              <title>PHP: 37m</title>
+            <rect x="75" y="74.60300197265195" width="30" height="19.00320324105731" fill="#0f53e2" rx="2" ry="2">
+              <title>Blade Tem…: 01:26</title>
             </rect>
            
-            <rect x="75" y="82.37822192618019" width="30" height="0.016585110736336176" fill="#0b7dff" rx="2" ry="2">
-              <title>Bash: 00m</title>
-            </rect>
-           
-            <rect x="75" y="79.28783510223009" width="30" height="3.0903868239501" fill="#0053ff" rx="2" ry="2">
-              <title>Markdown: 21m</title>
-            </rect>
-           <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> 
-            <rect x="120" y="104.88969462758376" width="30" height="1.6103053724162417" fill="#033ffc" rx="2" ry="2">
-              <title>JSON: 11m</title>
-            </rect>
-           
-            <rect x="120" y="103.97950967192196" width="30" height="0.91018495566181" fill="#2961d7" rx="2" ry="2">
-              <title>Python: 06m</title>
-            </rect>
-           
-            <rect x="120" y="92.0152696156959" width="30" height="11.964240056226055" fill="#008dff" rx="2" ry="2">
-              <title>Blade Tem…: 01:23</title>
-            </rect>
-           
-            <rect x="120" y="91.9645568073272" width="30" height="0.05071280836870775" fill="#1c4cff" rx="2" ry="2">
-              <title>HTML: 00m</title>
-            </rect>
-           
-            <rect x="120" y="80.11621195768339" width="30" height="11.84834484964381" fill="#1845e7" rx="2" ry="2">
-              <title>PHP: 01:22</title>
-            </rect>
-           
-            <rect x="120" y="79.24051285781843" width="30" height="0.8756990998649623" fill="#0b7dff" rx="2" ry="2">
-              <title>Bash: 06m</title>
-            </rect>
-           
-            <rect x="120" y="77.55593264525315" width="30" height="1.684580212565279" fill="#0053ff" rx="2" ry="2">
-              <title>Markdown: 11m</title>
-            </rect>
-           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> 
-            <rect x="165" y="106.4999976122789" width="30" height="2.3877210965067916e-06" fill="#033ffc" rx="2" ry="2">
-              <title>JSON: 00m</title>
-            </rect>
-           
-            <rect x="165" y="106.29404472909971" width="30" height="0.2059528831791933" fill="#0080fd" rx="2" ry="2">
+            <rect x="75" y="74.1712062288963" width="30" height="0.43179574375565094" fill="#0078f4" rx="2" ry="2">
               <title>Git: 01m</title>
             </rect>
            
-            <rect x="165" y="105.40893800811452" width="30" height="0.885106720985199" fill="#2961d7" rx="2" ry="2">
-              <title>Python: 06m</title>
+            <rect x="75" y="74.16939193020262" width="30" height="0.001814298693674335" fill="#0062ff" rx="2" ry="2">
+              <title>Other: 00m</title>
             </rect>
            
-            <rect x="165" y="105.3438129152073" width="30" height="0.06512509290722275" fill="#1940ff" rx="2" ry="2">
-              <title>Git Config: 00m</title>
+            <rect x="75" y="71.88843651463426" width="30" height="2.28095541556836" fill="#0071ff" rx="2" ry="2">
+              <title>Bash: 10m</title>
             </rect>
            
-            <rect x="165" y="102.41447071605329" width="30" height="2.9293421991540067" fill="#008dff" rx="2" ry="2">
-              <title>Blade Tem…: 20m</title>
+            <rect x="75" y="63.91724909592651" width="30" height="7.971187418707758" fill="#086ad3" rx="2" ry="2">
+              <title>YAML: 36m</title>
             </rect>
            
-            <rect x="165" y="99.54966145497457" width="30" height="2.864809261078717" fill="#174cff" rx="2" ry="2">
-              <title>YAML: 19m</title>
+            <rect x="75" y="61.7327416520071" width="30" height="2.184507443919409" fill="#1346ff" rx="2" ry="2">
+              <title>Markdown: 09m</title>
+            </rect>
+           <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> 
+            <rect x="120" y="82.35360886597088" width="30" height="24.146391134029113" fill="#008bff" rx="2" ry="2">
+              <title>PHP: 01:49</title>
             </rect>
            
-            <rect x="165" y="98.92382304153246" width="30" height="0.6258384134421058" fill="#0084e6" rx="2" ry="2">
-              <title>CSS: 04m</title>
+            <rect x="120" y="82.1593650529957" width="30" height="0.19424381297518606" fill="#0078f4" rx="2" ry="2">
+              <title>Git: 00m</title>
             </rect>
            
-            <rect x="165" y="97.11457274735527" width="30" height="1.8092502941771877" fill="#1845e7" rx="2" ry="2">
-              <title>PHP: 12m</title>
+            <rect x="120" y="80.87792294751797" width="30" height="1.2814421054777192" fill="#0062ff" rx="2" ry="2">
+              <title>Other: 05m</title>
             </rect>
            
-            <rect x="165" y="94.08586553477014" width="30" height="3.028707212585137" fill="#0b7dff" rx="2" ry="2">
+            <rect x="120" y="76.21516428676667" width="30" height="4.662758660751302" fill="#0071ff" rx="2" ry="2">
               <title>Bash: 21m</title>
             </rect>
            
-            <rect x="165" y="91.7864160994801" width="30" height="2.299449435290032" fill="#0053ff" rx="2" ry="2">
-              <title>Markdown: 16m</title>
-            </rect>
-           <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> 
-            <rect x="210" y="106.19778852853624" width="30" height="0.30221147146376814" fill="#033ffc" rx="2" ry="2">
-              <title>JSON: 02m</title>
+            <rect x="120" y="70.7010845270376" width="30" height="5.5140797597290705" fill="#086ad3" rx="2" ry="2">
+              <title>YAML: 25m</title>
             </rect>
            
-            <rect x="210" y="105.34195765591531" width="30" height="0.8558308726209294" fill="#0080fd" rx="2" ry="2">
-              <title>Git: 05m</title>
+            <rect x="120" y="69.59600400712716" width="30" height="1.1050805199104285" fill="#1346ff" rx="2" ry="2">
+              <title>Markdown: 05m</title>
+            </rect>
+           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> 
+            <rect x="165" y="102.26097190095716" width="30" height="4.2390280990428355" fill="#008bff" rx="2" ry="2">
+              <title>PHP: 19m</title>
             </rect>
            
-            <rect x="210" y="86.06341872792329" width="30" height="19.27853892799202" fill="#008dff" rx="2" ry="2">
-              <title>Blade Tem…: 02:14</title>
+            <rect x="165" y="99.63307409592191" width="30" height="2.6278978050352424" fill="#0f53e2" rx="2" ry="2">
+              <title>Blade Tem…: 11m</title>
             </rect>
            
-            <rect x="210" y="84.21952498835688" width="30" height="1.8438937395664048" fill="#174cff" rx="2" ry="2">
-              <title>YAML: 12m</title>
+            <rect x="165" y="98.0290357265651" width="30" height="1.6040383693568132" fill="#0062ff" rx="2" ry="2">
+              <title>Other: 07m</title>
             </rect>
+           <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> 
+            <circle cx="35.5" cy="150.5" r="5" fill="#056cf4" />
+            <text x="47.5" y="154.5" font-size="10" fill="#37b7a8">TypeScript</text>
            
-            <rect x="210" y="80.01376200859556" width="30" height="4.205762979761317" fill="#0084e6" rx="2" ry="2">
-              <title>CSS: 29m</title>
-            </rect>
+            <circle cx="158.5" cy="150.5" r="5" fill="#1f8eff" />
+            <text x="170.5" y="154.5" font-size="10" fill="#37b7a8">CSS</text>
            
-            <rect x="210" y="72.82227079598623" width="30" height="7.191491212609331" fill="#1845e7" rx="2" ry="2">
-              <title>PHP: 50m</title>
-            </rect>
+            <circle cx="281.5" cy="150.5" r="5" fill="#008bff" />
+            <text x="293.5" y="154.5" font-size="10" fill="#37b7a8">PHP</text>
            
-            <rect x="210" y="72.07060186847932" width="30" height="0.751668927506917" fill="#0b7dff" rx="2" ry="2">
-              <title>Bash: 05m</title>
-            </rect>
+            <circle cx="35.5" cy="170.5" r="5" fill="#0f53e2" />
+            <text x="47.5" y="174.5" font-size="10" fill="#37b7a8">Blade Tem…</text>
            
-            <rect x="210" y="70.65039491116146" width="30" height="1.4202069573178537" fill="#004cf8" rx="2" ry="2">
-              <title>TypeScript: 09m</title>
-            </rect>
+            <circle cx="158.5" cy="170.5" r="5" fill="#0078f4" />
+            <text x="170.5" y="174.5" font-size="10" fill="#37b7a8">Git</text>
            
-            <rect x="210" y="67.57312622691556" width="30" height="3.0772686842458916" fill="#0053ff" rx="2" ry="2">
-              <title>Markdown: 21m</title>
-            </rect>
-           <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> 
-            <circle cx="35.5" cy="150.5" r="5" fill="#033ffc" />
-            <text x="47.5" y="154.5" font-size="10" fill="#37b7a8">JSON</text>
+            <circle cx="281.5" cy="170.5" r="5" fill="#0062ff" />
+            <text x="293.5" y="174.5" font-size="10" fill="#37b7a8">Other</text>
            
-            <circle cx="158.5" cy="150.5" r="5" fill="#0080fd" />
-            <text x="170.5" y="154.5" font-size="10" fill="#37b7a8">Git</text>
+            <circle cx="35.5" cy="190.5" r="5" fill="#0071ff" />
+            <text x="47.5" y="194.5" font-size="10" fill="#37b7a8">Bash</text>
            
-            <circle cx="281.5" cy="150.5" r="5" fill="#2961d7" />
-            <text x="293.5" y="154.5" font-size="10" fill="#37b7a8">Python</text>
+            <circle cx="158.5" cy="190.5" r="5" fill="#115ad5" />
+            <text x="170.5" y="194.5" font-size="10" fill="#37b7a8">JavaScript</text>
            
-            <circle cx="35.5" cy="170.5" r="5" fill="#1940ff" />
-            <text x="47.5" y="174.5" font-size="10" fill="#37b7a8">Git Config</text>
+            <circle cx="281.5" cy="190.5" r="5" fill="#086ad3" />
+            <text x="293.5" y="194.5" font-size="10" fill="#37b7a8">YAML</text>
            
-            <circle cx="158.5" cy="170.5" r="5" fill="#008dff" />
-            <text x="170.5" y="174.5" font-size="10" fill="#37b7a8">Blade Tem…</text>
-           
-            <circle cx="281.5" cy="170.5" r="5" fill="#1c4cff" />
-            <text x="293.5" y="174.5" font-size="10" fill="#37b7a8">HTML</text>
-           
-            <circle cx="35.5" cy="190.5" r="5" fill="#174cff" />
-            <text x="47.5" y="194.5" font-size="10" fill="#37b7a8">YAML</text>
-           
-            <circle cx="158.5" cy="190.5" r="5" fill="#0084e6" />
-            <text x="170.5" y="194.5" font-size="10" fill="#37b7a8">CSS</text>
-           
-            <circle cx="281.5" cy="190.5" r="5" fill="#1845e7" />
-            <text x="293.5" y="194.5" font-size="10" fill="#37b7a8">PHP</text>
-           
-            <circle cx="35.5" cy="210.5" r="5" fill="#0b7dff" />
-            <text x="47.5" y="214.5" font-size="10" fill="#37b7a8">Bash</text>
-           
-            <circle cx="158.5" cy="210.5" r="5" fill="#004cf8" />
-            <text x="170.5" y="214.5" font-size="10" fill="#37b7a8">TypeScript</text>
-           
-            <circle cx="281.5" cy="210.5" r="5" fill="#0053ff" />
-            <text x="293.5" y="214.5" font-size="10" fill="#37b7a8">Markdown</text>
+            <circle cx="35.5" cy="210.5" r="5" fill="#1346ff" />
+            <text x="47.5" y="214.5" font-size="10" fill="#37b7a8">Markdown</text>
           
-    <text x="177.5" y="242.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 19 hrs 45 mins</text>
+    <text x="177.5" y="242.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 11 hrs 21 mins</text>
     </g>
 </svg>
