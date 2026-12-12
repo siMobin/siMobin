@@ -14,34 +14,34 @@
       <text font-family="Calibri" x="245.0" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">I mostly code in TypeScript</text>
 <text font-family="Calibri" x="67" y="55.5" font-size="10" text-anchor="end" fill="#37b7a8">TypeScript</text>
 <rect x="75" y="46.5" width="340.0" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="421.0" y="55.5" font-size="9" fill="#37b7a8">310:48    |    43.7%</text>
+<text font-family="Calibri" x="421.0" y="55.5" font-size="9" fill="#37b7a8">321:25    |    43.8%</text>
 <text font-family="Calibri" x="67" y="79.5" font-size="10" text-anchor="end" fill="#37b7a8">Blade Tem…</text>
-<rect x="75" y="70.5" width="104.54369276969852" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="185.5436927696985" y="79.5" font-size="9" fill="#37b7a8">95:34    |    13.4%</text>
+<rect x="75" y="70.5" width="103.41701604373735" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="184.41701604373736" y="79.5" font-size="9" fill="#37b7a8">97:46    |    13.3%</text>
 <text font-family="Calibri" x="67" y="103.5" font-size="10" text-anchor="end" fill="#37b7a8">PHP</text>
-<rect x="75" y="94.5" width="96.00079417523062" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="177.00079417523062" y="103.5" font-size="9" fill="#37b7a8">87:45    |    12.3%</text>
+<rect x="75" y="94.5" width="94.87883092984458" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="175.87883092984458" y="103.5" font-size="9" fill="#37b7a8">89:41    |    12.2%</text>
 <text font-family="Calibri" x="67" y="127.5" font-size="10" text-anchor="end" fill="#37b7a8">TeX</text>
-<rect x="75" y="118.5" width="55.74672716885656" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="136.74672716885655" y="127.5" font-size="9" fill="#37b7a8">50:57    |    7.2%</text>
+<rect x="75" y="118.5" width="53.90456897404402" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="134.90456897404403" y="127.5" font-size="9" fill="#37b7a8">50:57    |    6.9%</text>
 <text font-family="Calibri" x="67" y="151.5" font-size="10" text-anchor="end" fill="#37b7a8">CSS</text>
-<rect x="75" y="142.5" width="49.3407365611516" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="130.3407365611516" y="151.5" font-size="9" fill="#37b7a8">45:06    |    6.3%</text>
+<rect x="75" y="142.5" width="49.43910440270754" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="130.43910440270753" y="151.5" font-size="9" fill="#37b7a8">46:44    |    6.4%</text>
 <text font-family="Calibri" x="67" y="175.5" font-size="10" text-anchor="end" fill="#37b7a8">Markdown</text>
-<rect x="75" y="166.5" width="34.58997297269778" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="115.58997297269778" y="175.5" font-size="9" fill="#37b7a8">31:37    |    4.4%</text>
+<rect x="75" y="166.5" width="34.93827875749495" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="115.93827875749494" y="175.5" font-size="9" fill="#37b7a8">33:01    |    4.5%</text>
 <text font-family="Calibri" x="67" y="199.5" font-size="10" text-anchor="end" fill="#37b7a8">JavaScript</text>
-<rect x="75" y="190.5" width="28.828711053309373" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="109.82871105330938" y="199.5" font-size="9" fill="#37b7a8">26:21    |    3.7%</text>
+<rect x="75" y="190.5" width="29.096749766793646" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="110.09674976679365" y="199.5" font-size="9" fill="#37b7a8">27:30    |    3.7%</text>
 <text font-family="Calibri" x="67" y="223.5" font-size="10" text-anchor="end" fill="#37b7a8">YAML</text>
-<rect x="75" y="214.5" width="26.538094757009134" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="107.53809475700913" y="223.5" font-size="9" fill="#37b7a8">24:15    |    3.4%</text>
+<rect x="75" y="214.5" width="26.568558880744735" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="107.56855888074473" y="223.5" font-size="9" fill="#37b7a8">25:07    |    3.4%</text>
 <text font-family="Calibri" x="67" y="247.5" font-size="10" text-anchor="end" fill="#37b7a8">Bash</text>
-<rect x="75" y="238.5" width="22.95569558190435" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="103.95569558190435" y="247.5" font-size="9" fill="#37b7a8">20:59    |    2.9%</text>
+<rect x="75" y="238.5" width="23.021300355548778" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="104.02130035554877" y="247.5" font-size="9" fill="#37b7a8">21:45    |    3.0%</text>
 <text font-family="Calibri" x="67" y="271.5" font-size="10" text-anchor="end" fill="#37b7a8">JSON</text>
-<rect x="75" y="262.5" width="20.214362141504598" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="101.2143621415046" y="271.5" font-size="9" fill="#37b7a8">18:28    |    2.6%</text>
-<text font-family="Calibri" x="245.0" y="306.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 757 hrs 53 mins</text>
+<rect x="75" y="262.5" width="20.746113933361567" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="101.74611393336157" y="271.5" font-size="9" fill="#37b7a8">19:36    |    2.7%</text>
+<text font-family="Calibri" x="245.0" y="306.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 780 hrs 11 mins</text>
     </g>
 </svg>

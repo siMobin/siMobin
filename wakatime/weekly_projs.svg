@@ -11,48 +11,56 @@
   />
   
   <g transform="translate(0.0, 10) scale(1)">
-      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly worked on hcf-admin</text>
+      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly worked on HelpTheChildrenFoundation</text>
     
-            <rect x="30" y="46.5" width="30" height="60.0" fill="#004bdb" rx="2" ry="2">
-              <title>hcf-admin: 04:32</title>
+            <rect x="30" y="80.19272822278973" width="30" height="26.307271777210282" fill="#0078d4" rx="2" ry="2">
+              <title>hcf-admin: 03:31</title>
             </rect>
            <text x="45.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sat</text> 
-            <rect x="75" y="103.6078609755063" width="30" height="2.892139024493706" fill="#1f5bff" rx="2" ry="2">
+            <rect x="75" y="103.52713235724416" width="30" height="2.9728676427558436" fill="#006bdb" rx="2" ry="2">
+              <title>hackerrank-orchestr…: 23m</title>
+            </rect>
+           
+            <rect x="75" y="87.1232892603213" width="30" height="16.40384309692286" fill="#0078d4" rx="2" ry="2">
+              <title>hcf-admin: 02:11</title>
+            </rect>
+           <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> 
+            <rect x="120" y="57.34028420223864" width="30" height="49.15971579776136" fill="#146fff" rx="2" ry="2">
+              <title>yfbd-web: 06:34</title>
+            </rect>
+           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> 
+            <rect x="165" y="104.86574374401046" width="30" height="1.6342562559895344" fill="#146fff" rx="2" ry="2">
               <title>yfbd-web: 13m</title>
             </rect>
            
-            <rect x="75" y="93.74098116342944" width="30" height="9.866879812076853" fill="#0087ff" rx="2" ry="2">
-              <title>yfbd-n8n: 44m</title>
+            <rect x="165" y="46.49999999999999" width="30" height="58.365743744010466" fill="#0272ff" rx="2" ry="2">
+              <title>HelpTheChildrenFoun…: 07:48</title>
+            </rect>
+           <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> 
+            <rect x="210" y="105.66555332402815" width="30" height="0.8344466759718454" fill="#146fff" rx="2" ry="2">
+              <title>yfbd-web: 06m</title>
             </rect>
            
-            <rect x="75" y="61.7327416520071" width="30" height="32.00823951142234" fill="#004bdb" rx="2" ry="2">
-              <title>hcf-admin: 02:25</title>
+            <rect x="210" y="94.33226896531974" width="30" height="11.333284358708415" fill="#0272ff" rx="2" ry="2">
+              <title>HelpTheChildrenFoun…: 01:31</title>
             </rect>
-           <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> 
-            <rect x="120" y="99.85059896035298" width="30" height="6.649401039647017" fill="#175dff" rx="2" ry="2">
-              <title>redis-insight: 30m</title>
+           <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> 
+            <rect x="300" y="105.91960296520602" width="30" height="0.5803970347939807" fill="#0272ff" rx="2" ry="2">
+              <title>HelpTheChildrenFoun…: 04m</title>
             </rect>
+           <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> 
+            <circle cx="-20.0" cy="150.5" r="5" fill="#146fff" />
+            <text x="-8.0" y="154.5" font-size="10" fill="#37b7a8">yfbd-web</text>
            
-            <rect x="120" y="69.59600400712719" width="30" height="30.254594953225798" fill="#004bdb" rx="2" ry="2">
-              <title>hcf-admin: 02:17</title>
-            </rect>
-           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> 
-            <rect x="165" y="98.02903572656511" width="30" height="8.470964273434891" fill="#004bdb" rx="2" ry="2">
-              <title>hcf-admin: 38m</title>
-            </rect>
-           <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> 
-            <circle cx="103.5" cy="150.5" r="5" fill="#1f5bff" />
-            <text x="115.5" y="154.5" font-size="10" fill="#37b7a8">yfbd-web</text>
+            <circle cx="220.0" cy="150.5" r="5" fill="#006bdb" />
+            <text x="232.0" y="154.5" font-size="10" fill="#37b7a8">hackerrank-orchestr…</text>
            
-            <circle cx="220.0" cy="150.5" r="5" fill="#0087ff" />
-            <text x="232.0" y="154.5" font-size="10" fill="#37b7a8">yfbd-n8n</text>
+            <circle cx="-20.0" cy="170.5" r="5" fill="#0272ff" />
+            <text x="-8.0" y="174.5" font-size="10" fill="#37b7a8">HelpTheChildrenFoun…</text>
            
-            <circle cx="103.5" cy="170.5" r="5" fill="#175dff" />
-            <text x="115.5" y="174.5" font-size="10" fill="#37b7a8">redis-insight</text>
-           
-            <circle cx="220.0" cy="170.5" r="5" fill="#004bdb" />
+            <circle cx="220.0" cy="170.5" r="5" fill="#0078d4" />
             <text x="232.0" y="174.5" font-size="10" fill="#37b7a8">hcf-admin</text>
           
-    <text x="177.5" y="202.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 11 hrs 21 mins</text>
+    <text x="177.5" y="202.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 22 hrs 25 mins</text>
     </g>
 </svg>
