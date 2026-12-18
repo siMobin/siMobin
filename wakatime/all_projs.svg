@@ -14,10 +14,10 @@
       <text font-family="Calibri" x="300.0" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">I mostly code for yfbd</text>
 <text font-family="Calibri" x="122" y="55.5" font-size="10" text-anchor="end" fill="#37b7a8">yfbd</text>
 <rect x="130" y="46.5" width="400.0" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="536.0" y="55.5" font-size="9" fill="#37b7a8">148:43    |    22.9%</text>
+<text font-family="Calibri" x="536.0" y="55.5" font-size="9" fill="#37b7a8">148:43    |    22.8%</text>
 <text font-family="Calibri" x="122" y="79.5" font-size="10" text-anchor="end" fill="#37b7a8">HelpTheChildrenFoun…</text>
-<rect x="130" y="70.5" width="348.03506449488026" height="12" fill="#006aff" rx="2" ry="2" />
-<text font-family="Calibri" x="484.03506449488026" y="79.5" font-size="9" fill="#37b7a8">129:23    |    19.9%</text>
+<rect x="130" y="70.5" width="350.0437466040217" height="12" fill="#006aff" rx="2" ry="2" />
+<text font-family="Calibri" x="486.0437466040217" y="79.5" font-size="9" fill="#37b7a8">130:08    |    20.0%</text>
 <text font-family="Calibri" x="122" y="103.5" font-size="10" text-anchor="end" fill="#37b7a8">hcf-admin</text>
 <rect x="130" y="94.5" width="309.44215903704963" height="12" fill="#006aff" rx="2" ry="2" />
 <text font-family="Calibri" x="445.44215903704963" y="103.5" font-size="9" fill="#37b7a8">115:02    |    17.7%</text>
@@ -42,6 +42,6 @@
 <text font-family="Calibri" x="122" y="271.5" font-size="10" text-anchor="end" fill="#37b7a8">wakatime-client</text>
 <rect x="130" y="262.5" width="52.40952167814462" height="12" fill="#006aff" rx="2" ry="2" />
 <text font-family="Calibri" x="188.4095216781446" y="271.5" font-size="9" fill="#37b7a8">19:29    |    3.0%</text>
-<text font-family="Calibri" x="300.0" y="306.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 780 hrs 11 mins</text>
+<text font-family="Calibri" x="300.0" y="306.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 780 hrs 58 mins</text>
     </g>
 </svg>

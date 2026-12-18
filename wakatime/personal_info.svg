@@ -12,34 +12,35 @@
   
   <g transform="translate(0.0, 10) scale(1)">
       <text x="240.0" y="30" text-anchor="middle" fill="#006aff" font-size="15" font-weight="bold" font-family="Calibri">Coding History</text>
-<path d="M 135.0 68.0 A 72 72 0 1 1 75.52658855781962 99.41782002616014 L 100.30717665872811 116.32706168192675 A 42 42 0 1 0 135.0 98.0 Z" fill="hsl(167.6559523087376, 60%, 55%)" />
-<path d="M 75.52658855781962 99.41782002616014 A 72 72 0 0 1 119.16126629802302 69.76372365566452 L 125.76073867384676 99.02883879913765 A 42 42 0 0 0 100.30717665872811 116.32706168192675 Z" fill="hsl(305.16395230873763, 60%, 55%)" />
-<path d="M 119.16126629802302 69.76372365566452 A 72 72 0 0 1 133.46199322651984 68.01642871345761 L 134.10282938213658 98.0095834161836 A 42 42 0 0 0 125.76073867384676 99.02883879913765 Z" fill="hsl(82.67195230873762, 60%, 55%)" />
-<path d="M 133.46199322651984 68.01642871345761 A 72 72 0 0 1 134.27618924471534 68.00363830032427 L 134.5777770594173 98.00212234185582 A 42 42 0 0 0 134.10282938213658 98.0095834161836 Z" fill="hsl(220.1799523087376, 60%, 55%)" />
-<path d="M 134.27618924471534 68.00363830032427 A 72 72 0 0 1 134.77380570101667 68.00035530546621 L 134.86805332559305 98.00020726152195 A 42 42 0 0 0 134.5777770594173 98.00212234185582 Z" fill="hsl(357.68795230873764, 60%, 55%)" />
-<path d="M 134.77380570101667 68.00035530546621 A 72 72 0 0 1 135.0 68.0 L 135.0 98.0 A 42 42 0 0 0 134.86805332559305 98.00020726152195 Z" fill="hsl(135.19595230873767, 60%, 55%)" />
+<path d="M 135.0 68.0 A 72 72 0 1 1 75.45019865223153 99.52999679464662 L 100.26261588046839 116.39249813021053 A 42 42 0 1 0 135.0 98.0 Z" fill="hsl(44.95994267390606, 60%, 55%)" />
+<path d="M 75.45019865223153 99.52999679464662 A 72 72 0 0 1 119.11713867341153 69.77368928898257 L 125.73499755949007 99.03465208523983 A 42 42 0 0 0 100.26261588046839 116.39249813021053 Z" fill="hsl(182.46794267390607, 60%, 55%)" />
+<path d="M 119.11713867341153 69.77368928898257 A 72 72 0 0 1 133.4167649213396 68.01740928053715 L 134.07644620411477 98.01015541364667 A 42 42 0 0 0 125.73499755949007 99.03465208523983 Z" fill="hsl(319.9759426739061, 60%, 55%)" />
+<path d="M 133.4167649213396 68.01740928053715 A 72 72 0 0 1 134.23095274236613 68.00410729551632 L 134.55138909971356 98.00239592238452 A 42 42 0 0 0 134.07644620411477 98.01015541364667 Z" fill="hsl(97.48394267390609, 60%, 55%)" />
+<path d="M 134.23095274236613 68.00410729551632 A 72 72 0 0 1 134.72856703767553 68.0005116396862 L 134.8416641053107 98.00029845648362 A 42 42 0 0 0 134.55138909971356 98.00239592238452 Z" fill="hsl(234.99194267390612, 60%, 55%)" />
+<path d="M 134.72856703767553 68.0005116396862 A 72 72 0 0 1 134.9547610687649 68.00001421222987 L 134.97361062344618 98.00000829046743 A 42 42 0 0 0 134.8416641053107 98.00029845648362 Z" fill="hsl(12.499942673906162, 60%, 55%)" />
+<path d="M 134.9547610687649 68.00001421222987 A 72 72 0 0 1 135.0 68.0 L 135.0 98.0 A 42 42 0 0 0 134.97361062344618 98.00000829046743 Z" fill="#e0e0e0" />
 
     <text x="135" y="138" text-anchor="middle" fill="#37b7a8" font-size="24" font-weight="bold" font-family="Calibri">780<tspan font-size="14" font-weight="normal"> hr</tspan></text>
-    <text x="135" y="154" text-anchor="middle" fill="#37b7a8" font-size="14" font-weight="bold" font-family="Calibri">11<tspan font-size="10" font-weight="normal"> min</tspan></text>
-<text x="240" y="50" fill="#37b7a8" font-size="12" font-family="Calibri"><tspan font-weight="bold">Daily Avg:</tspan> 2 hrs 52 mins</text>
+    <text x="135" y="154" text-anchor="middle" fill="#37b7a8" font-size="14" font-weight="bold" font-family="Calibri">58<tspan font-size="10" font-weight="normal"> min</tspan></text>
+<text x="240" y="50" fill="#37b7a8" font-size="12" font-family="Calibri"><tspan font-weight="bold">Daily Avg:</tspan> 2 hrs 51 mins</text>
 <text x="240" y="69" fill="#37b7a8" font-size="12" font-family="Calibri"><tspan font-weight="bold">Peak:</tspan> 9 hrs 14 mins</text>
 <text x="240" y="96" fill="#006aff" font-size="12" font-weight="bold" font-family="Calibri">Categories</text>
-<rect x="240" y="106" width="8" height="8" rx="2" fill="hsl(167.6559523087376, 60%, 55%)" />
+<rect x="240" y="106" width="8" height="8" rx="2" fill="hsl(44.95994267390606, 60%, 55%)" />
 <text x="253" y="113" fill="#37b7a8" font-size="12" font-family="Calibri">Coding</text>
-<text x="430" y="113" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">666 hours 41 minutes</text>
-<rect x="240" y="125" width="8" height="8" rx="2" fill="hsl(305.16395230873763, 60%, 55%)" />
+<text x="430" y="113" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">667 hours 7 minutes</text>
+<rect x="240" y="125" width="8" height="8" rx="2" fill="hsl(182.46794267390607, 60%, 55%)" />
 <text x="253" y="132" fill="#37b7a8" font-size="12" font-family="Calibri">AI Coding</text>
-<text x="430" y="132" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">94 hours 10 minutes</text>
-<rect x="240" y="144" width="8" height="8" rx="2" fill="hsl(82.67195230873762, 60%, 55%)" />
+<text x="430" y="132" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">94 hours 27 minutes</text>
+<rect x="240" y="144" width="8" height="8" rx="2" fill="hsl(319.9759426739061, 60%, 55%)" />
 <text x="253" y="151" fill="#37b7a8" font-size="12" font-family="Calibri">Writing Docs</text>
-<text x="430" y="151" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">25 hours 7 minutes</text>
-<rect x="240" y="163" width="8" height="8" rx="2" fill="hsl(220.1799523087376, 60%, 55%)" />
+<text x="430" y="151" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">25 hours 12 minutes</text>
+<rect x="240" y="163" width="8" height="8" rx="2" fill="hsl(97.48394267390609, 60%, 55%)" />
 <text x="253" y="170" fill="#37b7a8" font-size="12" font-family="Calibri">Debugging</text>
 <text x="430" y="170" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">1 hour 26 minutes</text>
-<rect x="240" y="182" width="8" height="8" rx="2" fill="hsl(357.68795230873764, 60%, 55%)" />
+<rect x="240" y="182" width="8" height="8" rx="2" fill="hsl(234.99194267390612, 60%, 55%)" />
 <text x="253" y="189" fill="#37b7a8" font-size="12" font-family="Calibri">Writing Tests</text>
 <text x="430" y="189" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">54 minutes</text>
-<rect x="240" y="201" width="8" height="8" rx="2" fill="hsl(135.19595230873767, 60%, 55%)" />
+<rect x="240" y="201" width="8" height="8" rx="2" fill="hsl(12.499942673906162, 60%, 55%)" />
 <text x="253" y="208" fill="#37b7a8" font-size="12" font-family="Calibri">Building</text>
 <text x="430" y="208" fill="#37b7a8" font-size="10" font-family="Calibri" text-anchor="end">22 minutes</text>
     </g>
