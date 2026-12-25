@@ -1,9 +1,9 @@
-<svg width="363" height="242.5" xmlns="http://www.w3.org/2000/svg" style="font-family:Calibri,sans-serif;">
+<svg width="363" height="262.5" xmlns="http://www.w3.org/2000/svg" style="font-family:Calibri,sans-serif;">
   <rect
     x="1.0"
     y="1.0"
     width="361"
-    height="240.5"
+    height="260.5"
     fill="none" stroke="none"
     
     rx="10"
@@ -11,47 +11,101 @@
   />
   
   <g transform="translate(0.0, 10) scale(1)">
-      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly wrote in TypeScript</text>
-    
-            <rect x="30" y="76.00392722882371" width="30" height="30.49607277117629" fill="#007afe" rx="2" ry="2">
-              <title>TypeScript: 22m</title>
+      <text x="177.5" y="22.5" font-size="12" text-anchor="middle" fill="#37b7a8" font-weight="bold">This week, I mostly wrote in Blade Template</text>
+    <text x="45.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sat</text> 
+            <rect x="75" y="90.71249670918075" width="30" height="15.787503290819243" fill="#0058ff" rx="2" ry="2">
+              <title>Blade Tem…: 01:20</title>
             </rect>
            
-            <rect x="30" y="73.45394558453167" width="30" height="2.549981644292044" fill="#003ee3" rx="2" ry="2">
+            <rect x="75" y="81.1840152355232" width="30" height="9.528481473657544" fill="#1993e6" rx="2" ry="2">
+              <title>PHP: 48m</title>
+            </rect>
+           
+            <rect x="75" y="64.14851198142344" width="30" height="17.035503254099766" fill="#1a5ad4" rx="2" ry="2">
+              <title>Markdown: 01:26</title>
+            </rect>
+           
+            <rect x="75" y="64.09234429493522" width="30" height="0.056167686488226766" fill="#1661d9" rx="2" ry="2">
+              <title>INI: 00m</title>
+            </rect>
+           
+            <rect x="75" y="51.84026770466218" width="30" height="12.252076590273031" fill="#0552f2" rx="2" ry="2">
+              <title>Other: 01:02</title>
+            </rect>
+           
+            <rect x="75" y="47.40503020778088" width="30" height="4.435237496881303" fill="#008dff" rx="2" ry="2">
+              <title>JSON: 22m</title>
+            </rect>
+           
+            <rect x="75" y="46.5" width="30" height="0.9050302077808792" fill="#0f86ff" rx="2" ry="2">
+              <title>Bash: 04m</title>
+            </rect>
+           <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> 
+            <rect x="120" y="93.01681440610015" width="30" height="13.483185593899846" fill="#0058ff" rx="2" ry="2">
+              <title>Blade Tem…: 01:08</title>
+            </rect>
+           
+            <rect x="120" y="83.56516188207867" width="30" height="9.451652524021478" fill="#1993e6" rx="2" ry="2">
+              <title>PHP: 48m</title>
+            </rect>
+           
+            <rect x="120" y="82.63629679916532" width="30" height="0.9288650829133451" fill="#1a5ad4" rx="2" ry="2">
+              <title>Markdown: 04m</title>
+            </rect>
+           
+            <rect x="120" y="75.62245038690416" width="30" height="7.013846412261158" fill="#0552f2" rx="2" ry="2">
+              <title>Other: 35m</title>
+            </rect>
+           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> 
+            <rect x="165" y="94.76211740025663" width="30" height="11.737882599743378" fill="#0058ff" rx="2" ry="2">
+              <title>Blade Tem…: 59m</title>
+            </rect>
+           
+            <rect x="165" y="84.21210334084954" width="30" height="10.550014059407088" fill="#1993e6" rx="2" ry="2">
+              <title>PHP: 53m</title>
+            </rect>
+           <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> 
+            <rect x="210" y="92.95027346721591" width="30" height="13.549726532784097" fill="#0058ff" rx="2" ry="2">
+              <title>Blade Tem…: 01:08</title>
+            </rect>
+           
+            <rect x="210" y="92.84475086872712" width="30" height="0.10552259848879679" fill="#1993e6" rx="2" ry="2">
+              <title>PHP: 00m</title>
+            </rect>
+           
+            <rect x="210" y="90.15419016776978" width="30" height="2.6905607009573402" fill="#1a5ad4" rx="2" ry="2">
+              <title>Markdown: 13m</title>
+            </rect>
+           
+            <rect x="210" y="78.15329775332535" width="30" height="12.000892414444436" fill="#0552f2" rx="2" ry="2">
+              <title>Other: 01:01</title>
+            </rect>
+           
+            <rect x="210" y="77.94462620828666" width="30" height="0.2086715450386795" fill="#008dff" rx="2" ry="2">
               <title>JSON: 01m</title>
             </rect>
+           <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> 
+            <circle cx="35.5" cy="150.5" r="5" fill="#0058ff" />
+            <text x="47.5" y="154.5" font-size="10" fill="#37b7a8">Blade Tem…</text>
            
-            <rect x="30" y="46.50000000000001" width="30" height="26.95394558453166" fill="#2c8dec" rx="2" ry="2">
-              <title>Markdown: 20m</title>
-            </rect>
-           <text x="45.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Fri</text> <text x="90.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sat</text> 
-            <rect x="120" y="106.49953134362666" width="30" height="0.00046865637333613037" fill="#084dff" rx="2" ry="2">
-              <title>Other: 00m</title>
-            </rect>
+            <circle cx="158.5" cy="150.5" r="5" fill="#1993e6" />
+            <text x="170.5" y="154.5" font-size="10" fill="#37b7a8">PHP</text>
            
-            <rect x="120" y="104.79638944898284" width="30" height="1.7031418946438155" fill="#2c8dec" rx="2" ry="2">
-              <title>Markdown: 01m</title>
-            </rect>
+            <circle cx="281.5" cy="150.5" r="5" fill="#1a5ad4" />
+            <text x="293.5" y="154.5" font-size="10" fill="#37b7a8">Markdown</text>
            
-            <rect x="120" y="103.66157151640463" width="30" height="1.1348179325782013" fill="#1c8fff" rx="2" ry="2">
-              <title>TeX: 00m</title>
-            </rect>
-           <text x="135.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Sun</text> <text x="180.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Mon</text> <text x="225.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Tue</text> <text x="270.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Wed</text> <text x="315.0" y="118.5" font-weight="bold" font-size="10" text-anchor="middle" fill="#37b7a8">Thu</text> 
-            <circle cx="74.5" cy="150.5" r="5" fill="#007afe" />
-            <text x="86.5" y="154.5" font-size="10" fill="#37b7a8">TypeScript</text>
+            <circle cx="35.5" cy="170.5" r="5" fill="#1661d9" />
+            <text x="47.5" y="174.5" font-size="10" fill="#37b7a8">INI</text>
            
-            <circle cx="171.5" cy="150.5" r="5" fill="#003ee3" />
-            <text x="183.5" y="154.5" font-size="10" fill="#37b7a8">JSON</text>
+            <circle cx="158.5" cy="170.5" r="5" fill="#0552f2" />
+            <text x="170.5" y="174.5" font-size="10" fill="#37b7a8">Other</text>
            
-            <circle cx="268.5" cy="150.5" r="5" fill="#084dff" />
-            <text x="280.5" y="154.5" font-size="10" fill="#37b7a8">Other</text>
+            <circle cx="281.5" cy="170.5" r="5" fill="#008dff" />
+            <text x="293.5" y="174.5" font-size="10" fill="#37b7a8">JSON</text>
            
-            <circle cx="74.5" cy="170.5" r="5" fill="#2c8dec" />
-            <text x="86.5" y="174.5" font-size="10" fill="#37b7a8">Markdown</text>
-           
-            <circle cx="171.5" cy="170.5" r="5" fill="#1c8fff" />
-            <text x="183.5" y="174.5" font-size="10" fill="#37b7a8">TeX</text>
+            <circle cx="35.5" cy="190.5" r="5" fill="#0f86ff" />
+            <text x="47.5" y="194.5" font-size="10" fill="#37b7a8">Bash</text>
           
-    <text x="177.5" y="202.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 46 mins</text>
+    <text x="177.5" y="222.5" font-size="12" text-anchor="middle" fill="#37b7a8"><tspan font-weight="bold">Total:</tspan> 12 hrs</text>
     </g>
 </svg>
