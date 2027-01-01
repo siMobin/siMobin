@@ -15,100 +15,100 @@
   
     <circle cx="200" cy="105" r="55" fill="none" stroke="#001533" stroke-width="26" />
     
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#e29d36" stroke-width="26"
-      stroke-dasharray="121.32582760015235 224.2493642947249"
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#e2369d" stroke-width="26"
+      stroke-dasharray="119.71109088608904 225.86410100878823"
       stroke-dashoffset="0"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#36e2e2" stroke-width="26"
-      stroke-dasharray="89.2652066774888 256.30998521738843"
-      stroke-dashoffset="-121.32582760015235"
-      transform="rotate(-90 200 105)"
-      stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#36e27b" stroke-width="26"
-      stroke-dasharray="52.732819343538026 292.8423725513392"
-      stroke-dashoffset="-210.59103427764114"
-      transform="rotate(-90 200 105)"
-      stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#c036e2" stroke-width="26"
-      stroke-dasharray="46.593861759347 298.98133013553024"
-      stroke-dashoffset="-263.3238536211792"
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#e29d36" stroke-width="26"
+      stroke-dasharray="88.07716774660571 257.49802414827155"
+      stroke-dashoffset="-119.71109088608904"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
     <circle cx="200" cy="105" r="55" fill="none" stroke="#e23636" stroke-width="26"
-      stroke-dasharray="16.793427120649266 328.781764774228"
-      stroke-dashoffset="-309.9177153805262"
+      stroke-dasharray="52.03099335055406 293.5441985443232"
+      stroke-dashoffset="-207.78825863269475"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#c0e236" stroke-width="26"
-      stroke-dasharray="7.174268720717313 338.40092317415997"
-      stroke-dashoffset="-326.71114250117546"
-      transform="rotate(-90 200 105)"
-      stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#59e236" stroke-width="26"
-      stroke-dasharray="5.750108331035624 339.82508356384164"
-      stroke-dashoffset="-333.88541122189275"
-      transform="rotate(-90 200 105)"
-      stroke-linecap="butt" />
-    <circle cx="200" cy="105" r="55" fill="none" stroke="#e2369d" stroke-width="26"
-      stroke-dasharray="3.6600435953252966 341.91514829955196"
-      stroke-dashoffset="-339.6355195529284"
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#36e2e2" stroke-width="26"
+      stroke-dasharray="50.57303206577497 295.0021598291023"
+      stroke-dashoffset="-259.8192519832488"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
     <circle cx="200" cy="105" r="55" fill="none" stroke="#5936e2" stroke-width="26"
-      stroke-dasharray="1.5699788596149675 344.0052130352623"
-      stroke-dashoffset="-343.2955631482537"
+      stroke-dasharray="16.569921838525605 329.00527005635166"
+      stroke-dashoffset="-310.3922840490238"
+      transform="rotate(-90 200 105)"
+      stroke-linecap="butt" />
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#36e27b" stroke-width="26"
+      stroke-dasharray="7.078785711624832 338.4964061832524"
+      stroke-dashoffset="-326.9622058875494"
+      transform="rotate(-90 200 105)"
+      stroke-linecap="butt" />
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#c0e236" stroke-width="26"
+      stroke-dasharray="5.673579604913398 339.90161228996385"
+      stroke-dashoffset="-334.0409915991742"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
     <circle cx="200" cy="105" r="55" fill="none" stroke="#367be2" stroke-width="26"
-      stroke-dasharray="0.7096498870086232 344.86554200786867"
-      stroke-dashoffset="-344.86554200786867"
+      stroke-dasharray="3.611331734995595 341.9638601598817"
+      stroke-dashoffset="-339.71457120408763"
+      transform="rotate(-90 200 105)"
+      stroke-linecap="butt" />
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#59e236" stroke-width="26"
+      stroke-dasharray="1.5490838650777918 344.02610802979945"
+      stroke-dashoffset="-343.3259029390832"
+      transform="rotate(-90 200 105)"
+      stroke-linecap="butt" />
+    <circle cx="200" cy="105" r="55" fill="none" stroke="#c036e2" stroke-width="26"
+      stroke-dasharray="0.7002050907162773 344.874986804161"
+      stroke-dashoffset="-344.87498680416104"
       transform="rotate(-90 200 105)"
       stroke-linecap="butt" />
     <text x="200" y="101" text-anchor="middle" fill="#37b7a8" font-size="24" font-weight="bold" font-family="Calibri">
-      71.1K
+      72.1K
     </text>
     <text x="200" y="117" text-anchor="middle" fill="#37b7a8" font-size="14" font-family="Calibri">
       lines of code
     </text>
   
-      <rect x="20" y="180" width="10" height="10" fill="#e29d36" rx="2" />
+      <rect x="20" y="180" width="10" height="10" fill="#e2369d" rx="2" />
       <text x="36" y="190" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Deepseek</tspan> 25K lines (35.1%) · $17.08
+        <tspan font-weight="bold">Deepseek</tspan> 25K lines (34.6%) · $17.08
       </text> 
-      <rect x="20" y="204" width="10" height="10" fill="#36e2e2" rx="2" />
+      <rect x="20" y="204" width="10" height="10" fill="#e29d36" rx="2" />
       <text x="36" y="214" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Opencode-Cli</tspan> 18.4K lines (25.8%) · $1145.16
+        <tspan font-weight="bold">Opencode-Cli</tspan> 18.4K lines (25.5%) · $1318.74
       </text> 
-      <rect x="20" y="228" width="10" height="10" fill="#36e27b" rx="2" />
+      <rect x="20" y="228" width="10" height="10" fill="#e23636" rx="2" />
       <text x="36" y="238" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Vscode</tspan> 10.8K lines (15.3%) · $763.17
+        <tspan font-weight="bold">Vscode</tspan> 10.8K lines (15.1%) · $922.03
       </text> 
-      <rect x="20" y="252" width="10" height="10" fill="#c036e2" rx="2" />
+      <rect x="20" y="252" width="10" height="10" fill="#36e2e2" rx="2" />
       <text x="36" y="262" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">GPT</tspan> 9.6K lines (13.5%) · $126.87
+        <tspan font-weight="bold">GPT</tspan> 10.5K lines (14.6%) · $128.46
       </text> 
-      <rect x="20" y="276" width="10" height="10" fill="#e23636" rx="2" />
+      <rect x="20" y="276" width="10" height="10" fill="#5936e2" rx="2" />
       <text x="36" y="286" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Hy</tspan> 3.5K lines (4.9%) · $70.11
+        <tspan font-weight="bold">Hy</tspan> 3.5K lines (4.8%) · $70.11
       </text> 
-      <rect x="220" y="180" width="10" height="10" fill="#c0e236" rx="2" />
+      <rect x="220" y="180" width="10" height="10" fill="#36e27b" rx="2" />
       <text x="236" y="190" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Nemotron</tspan> 1.5K lines (2.1%) · $44.93
+        <tspan font-weight="bold">Nemotron</tspan> 1.5K lines (2.0%) · $44.93
       </text> 
-      <rect x="220" y="204" width="10" height="10" fill="#59e236" rx="2" />
+      <rect x="220" y="204" width="10" height="10" fill="#c0e236" rx="2" />
       <text x="236" y="214" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Gemini</tspan> 1.2K lines (1.7%) · $0.46
+        <tspan font-weight="bold">Gemini</tspan> 1.2K lines (1.6%) · $0.46
       </text> 
-      <rect x="220" y="228" width="10" height="10" fill="#e2369d" rx="2" />
+      <rect x="220" y="228" width="10" height="10" fill="#367be2" rx="2" />
       <text x="236" y="238" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Code</tspan> 753 lines (1.1%) · $30.34
+        <tspan font-weight="bold">Code</tspan> 753 lines (1.0%) · $30.34
       </text> 
-      <rect x="220" y="252" width="10" height="10" fill="#5936e2" rx="2" />
+      <rect x="220" y="252" width="10" height="10" fill="#59e236" rx="2" />
       <text x="236" y="262" fill="#37b7a8" font-size="12" font-family="Calibri">
-        <tspan font-weight="bold">Glm</tspan> 323 lines (0.5%) · $0.10
+        <tspan font-weight="bold">Glm</tspan> 323 lines (0.4%) · $0.10
       </text> 
-      <rect x="220" y="276" width="10" height="10" fill="#367be2" rx="2" />
+      <rect x="220" y="276" width="10" height="10" fill="#c036e2" rx="2" />
       <text x="236" y="286" fill="#37b7a8" font-size="12" font-family="Calibri">
         <tspan font-weight="bold">Sonnet</tspan> 146 lines (0.2%) · $0.00
       </text>
